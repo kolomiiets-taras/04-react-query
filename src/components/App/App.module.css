@@ -1,0 +1,48 @@
+.app {
+  padding: 0 16px;
+}
+
+.pagination {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  margin: 24px 0;
+  padding: 0;
+  font-weight: 500;
+}
+
+.pagination li a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #1e293b;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.pagination li a:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.active a {
+  background-color: #6366f1;
+  border-color: #6366f1;
+  color: #fff;
+}
+
+.pagination li.disabled a {
+  opacity: 0.5;
+  pointer-events: none;
+}
